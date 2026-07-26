@@ -18,6 +18,11 @@ Thumbs.db
 # 个人任务备忘（不入库）
 agent.md
 
+# 设计稿 / 内部文档 / 本地运维脚本（不入库）
+design/
+docs/
+scripts/
+
 # Cursor 本地 QA 截图等中间产物（保留项目 skill）
 .cursor/*.png
 .cursor/qa-*
