@@ -23,6 +23,5 @@ design/
 docs/
 scripts/
 
-# Cursor 本地 QA 截图等中间产物（保留项目 skill）
-.cursor/*.png
-.cursor/qa-*
+# Cursor 本地配置 / skill / QA 截图（不入库）
+.cursor/
