@@ -1,0 +1,1034 @@
+{
+  "id": "demo-infinisynapse-gallery",
+  "name": "InfiniSynapse Vibe Coding",
+  "title": "InfiniSynapse Vibe Coding 作品长廊快照",
+  "type": "official",
+  "source": "demo_infinisynapse",
+  "createdAt": "2026-07-26T13:41:32.343Z",
+  "notes": "自官方公开接口同步（https://infinisynapse.cn/api/contest/gallery），共 47 件。来源页：https://infinisynapse.cn/contest/vibe-coding/gallery",
+  "extraFieldDefs": [
+    {
+      "key": "has_public_demo",
+      "label": "公网可体验",
+      "type": "boolean",
+      "forJudging": true,
+      "description": "是否提供可访问公网 URL"
+    },
+    {
+      "key": "mentions_infinisynapse",
+      "label": "简介提及 InfiniSynapse",
+      "type": "boolean",
+      "forJudging": true
+    },
+    {
+      "key": "data_source_type",
+      "label": "数据来源类型",
+      "type": "string",
+      "forJudging": true,
+      "description": "upload | builtin | web | self_generated | mixed"
+    },
+    {
+      "key": "has_3d_or_rich_viz",
+      "label": "强可视化/3D",
+      "type": "boolean",
+      "forJudging": false
+    },
+    {
+      "key": "exposes_task_id",
+      "label": "可核验 taskId",
+      "type": "boolean",
+      "forJudging": true
+    },
+    {
+      "key": "is_official",
+      "label": "官方样板",
+      "type": "boolean",
+      "forJudging": true
+    },
+    {
+      "key": "gallery_id",
+      "label": "官方长廊 ID",
+      "type": "string",
+      "forJudging": false
+    }
+  ],
+  "contestInfo": {
+    "name": "InfiniSynapse Vibe Coding",
+    "shortName": "Vibe Coding",
+    "theme": "泛数据分析应用开发",
+    "description": "用 InfiniSynapse 构建可演示的数据分析应用：监测赛场、挖掘空白机会、辅助差异化选题。",
+    "officialUrl": "https://infinisynapse.cn/contest/vibe-coding",
+    "organizer": "InfiniSynapse",
+    "startAt": "2026-07-01",
+    "endAt": "2026-07-31",
+    "rulesSummary": "截止前可迭代更新作品；需体现数据分析与 InfiniSynapse 能力。",
+    "judgeCriteria": [
+      "数据可信",
+      "产品完成度",
+      "创意差异",
+      "平台贴合"
+    ],
+    "notes": "默认官方赛场，由长廊同步维护。"
+  },
+  "works": [
+    {
+      "id": "w01",
+      "title": "智析账本 BillLens",
+      "summary": "智析账本是一款基于 InfiniSynapse 的个人财务数据 AI 智能分析 Web 应用。用户上传账单/流水 Excel 或 CSV，AI 自动完成消费结构分析、异常预警、节省建议，生成可视化 Markdown 报告和 PDF，支持多轮追问深化分析、历史记录回看、公开分享。核心价值：把个人财务数据变成可执行的决策依据。",
+      "url": "http://120.48.158.101:8080",
+      "votes": 116,
+      "tags": [
+        "财务"
+      ],
+      "updatedAt": "2026-07-23T04:56:40.906Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "upload",
+        "has_3d_or_rich_viz": true,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "5bf3ecb1-cf35-4f81-90ad-656183961cda",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w02",
+      "title": "Offer 雷达",
+      "summary": "面向求职者的入职前公司尽调助手，基于 InfiniSynapse 从经营、司法、舆情与岗位匹配等维度生成可核验的风险报告和接受 Offer 前行动清单。",
+      "url": "https://offer-radar.onrender.com",
+      "votes": 110,
+      "tags": [
+        "求职"
+      ],
+      "updatedAt": "2026-07-26T12:45:57.839Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": true,
+        "is_official": false,
+        "gallery_id": "79d08a84-1421-4bdf-86a8-c6e4b788127f",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w03",
+      "title": "LifeFlow Agent——本地生活数据决策分析管家",
+      "summary": "应用介绍： LifeFlow Agent 是一款整合本地生活信息与个人偏好、帮助用户提前做出选择的数据决策管家，提供个人管家、多管家协商和未来时间预演三种独立体验。系统综合餐厅排队、天气变化、交通状况、价格、余票及用户偏好，从时间、成本、风险和匹配度等维度生成推荐方案、对比看板与可下载报告。其中，多管家协商为每位用户配置独立管家，各自维护主人的预算、忌口、时间和出行偏好，再通过 Context Broker 仅交换脱敏后的必要约束，共同协商餐厅、时间、路线与活动安排；任意一方补充需求后，双方管家会自动重新计算方案，既避免单方偏好被忽略，也不共享原始聊天和",
+      "url": "https://qiyucai.cn/InfiniSynapse/",
+      "votes": 75,
+      "tags": [
+        "生活"
+      ],
+      "updatedAt": "2026-07-24T02:12:07.783Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": true,
+        "exposes_task_id": true,
+        "is_official": false,
+        "gallery_id": "eca12789-a402-484d-afd5-89369996c22f",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w04",
+      "title": "仲裁小助手",
+      "summary": "输入入职日期、月工资、城市，AI 自动生成赔偿计算单、仲裁申请书、证据清单、法条依据，并结合再就业周期数据判断赔偿金能否覆盖空窗期。",
+      "url": "https://la.tracemuse.top/",
+      "votes": 63,
+      "tags": [
+        "求职"
+      ],
+      "updatedAt": "2026-07-25T16:11:58.113Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": false,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "a3cdd422-4f7f-4bb2-a5dc-b607441f4e63",
+        "repo_url": "https://github.com/xyh202131/labor-arbitration"
+      }
+    },
+    {
+      "id": "w05",
+      "title": "FORGE·X 智造洞察 —— 面向 3D 打印（增材制造）工厂的生产数据分析应用",
+      "summary": "FORGE·X 智造洞察是一款面向 3D 打印工厂的生产数据分析应用：车间主管与工艺、质量工程师用自然语言提问“哪台机故障率最高、PLA 与 PETG 谁更易失败、成本花在哪”，后端经 InfiniSynapse Server API 订阅 SSE 事件流并发起分析任务，云端多步 SQL 聚合后返回含结论、图表与可执行建议的结构化报告，taskId 可在平台后台核对。数据可用内置示例、上传 CSV 或由配套 3D 打印仿真自动采集，问题机台可一键在 3D 视口高亮定位。",
+      "url": "https://ivancodes.cn/projects/forgex",
+      "votes": 46,
+      "tags": [],
+      "updatedAt": "2026-07-22T05:22:59.312Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "upload",
+        "has_3d_or_rich_viz": true,
+        "exposes_task_id": true,
+        "is_official": false,
+        "gallery_id": "80c98948-b50c-42d3-a3eb-2d6fb5bfc214",
+        "repo_url": "https://github.com/IvanCodesDev/ForgeX"
+      }
+    },
+    {
+      "id": "w06",
+      "title": "职牌",
+      "summary": "职牌是一款基于市场数据反向诊断职业身份的 AI 工具。用户上传简历后，AI Agent 从实时岗位市场数据、薪资水平、技能需求等多维度进行分析，输出一份深度行动报告和一张去隐私的职业身份诊断卡（8 种「职牌」之一）。",
+      "url": "http://43.161.226.67/",
+      "votes": 23,
+      "tags": [
+        "求职"
+      ],
+      "updatedAt": "2026-07-23T02:16:53.388Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": false,
+        "data_source_type": "upload",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "43a08ff6-930f-4822-8452-d6d9ac3f0c30",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w07",
+      "title": "医数智析",
+      "summary": "医数智析是一个基于 InfiniSynapse 构建的通用医疗健康数据分析应用，采用“患者健康档案＋医生专业工作台”双端架构。普通患者长期面临医疗数据“看不懂、存不全、用不上”的困境，医生也需要耗费大量时间整理分散资料，难以及时识别跨时间的健康趋势。医数智析希望让患者获得连续、清晰的健康管理，让医生更高效地作出专业判断，以 AI 辅助诊疗。系统将症状、检验指标、既往史、用药记录及上传资料统一为可追溯的纵向健康档案，通过多 Agent 协同完成数据质量检查、跨时间趋势识别、风险分层、鉴别诊断候选、检查建议和用药安全提示，并由医生审核后向患者发布专业意见。应",
+      "url": "https://129.204.17.83/agentmedicine/",
+      "votes": 16,
+      "tags": [
+        "医疗"
+      ],
+      "updatedAt": "2026-07-25T04:35:00.568Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "upload",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "7a4b3460-b178-4821-9f2b-22003f7ff588",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w08",
+      "title": "AI智能售卖机商品推荐",
+      "summary": "在无人零售领域，为运营商推荐商品补货策略以及销售分析",
+      "url": "https://productselect-production.up.railway.app/",
+      "votes": 14,
+      "tags": [
+        "运营"
+      ],
+      "updatedAt": "2026-07-24T02:08:12.714Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": false,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "880cf12b-4e96-4cc6-ba49-10cb22f524ab",
+        "repo_url": "https://github.com/nicozhan/productselect"
+      }
+    },
+    {
+      "id": "w09",
+      "title": "竞品对标分析器",
+      "summary": "面向智能硬件、消费电子、快消品等实体产品研发与市场团队的 AI 竞品对标 Web 应用。前端基于 Next.js，数据分析与 AI 推理通过 InfiniSynapse Server API 完成。",
+      "url": "http://120.25.227.94:3010",
+      "votes": 11,
+      "tags": [],
+      "updatedAt": "2026-07-23T02:17:02.331Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "e75d616f-4fa8-4cb5-8637-accd2a11a9ce",
+        "repo_url": "https://github.com/zhuangyvbin/infini-competitive-analysis"
+      }
+    },
+    {
+      "id": "w10",
+      "title": "SEO数据分析",
+      "summary": "SEO数据分析",
+      "url": "https://gsc-data-analysis.vercel.app/",
+      "votes": 11,
+      "tags": [
+        "运营"
+      ],
+      "updatedAt": "2026-07-21T10:15:08.760Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": false,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "1f4bb9ac-0c18-4edf-8abb-174126378cc5",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w11",
+      "title": "产品经理数据汇报工作台",
+      "summary": "将产品经理日常所需要进行的数据分析几大工作集成到了一个工作台中。按照科学的步骤完成数据分析的所有工作，并直接交付让领导满意的工作结果，可以在该工作台中进行。一、数据仪表盘建立；二、周报数据可视化报表；三、数据报告的 PPT ；四、深度的行研报告。",
+      "url": "http://8.141.101.70/data-workbench/",
+      "votes": 9,
+      "tags": [],
+      "updatedAt": "2026-07-24T06:42:15.889Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": false,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": true,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "7170d14f-9908-4c76-bedc-35e553455e09",
+        "repo_url": "https://github.com/zhengrui0207-png/data-analysis-workbench"
+      }
+    },
+    {
+      "id": "w12",
+      "title": "一眼看懂这只股票",
+      "summary": "上传财报、财务数据或研究资料，把复杂数字翻译成公司靠什么赚钱、经营是否健康、当前价格在期待什么，以及下一份财报应该看什么。",
+      "url": "https://infinisynapse-stock-explained.vercel.app/",
+      "votes": 9,
+      "tags": [
+        "财务"
+      ],
+      "updatedAt": "2026-07-24T06:40:59.695Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": false,
+        "data_source_type": "upload",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "0f941772-1593-4541-ac0d-848051f92a83",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w13",
+      "title": "就业气象局",
+      "summary": "融合 14 个就业、教育、城市、职业与生活数据源，通过综合研判、就业周期、城市选择等七个视图，帮助青年更透明地比较机会、时间成本与风险。",
+      "url": "http://tsyewz.top/infinisynapse/",
+      "votes": 8,
+      "tags": [
+        "求职"
+      ],
+      "updatedAt": "2026-07-20T09:46:08.905Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": false,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "ab6289dd-7fd2-4c40-865a-ae8f86e22322",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w14",
+      "title": "鼹鼠",
+      "summary": "【应用定位】 鼹鼠（谐音\"验数\"）是一个数字核查与可信生成引擎：把周报 / PPT / 底稿里的每个数字，对着你的真数（数据库、Excel 底稿）重新算一遍，给出带出处的三档结论；口径裁决一次、终身沉淀；核完可一键生成\"已核实版\"报告。一句话：要交的数，核完再交；收到的数，核 完再信。口号：数字对不对，挖一挖就知道。 【解决的问题】 职场里流转的数字大量不可信：周报被美化、口径互相打架（运营说转化率 18%，数据部说 12%）、报告与底稿对不上，人肉核对是审计 / 投行 / 咨询 / 经营分析岗的通宵日常；而对话式 AI 分析工具的 text2SQL 准",
+      "url": "https://yanshu.octoooo.com",
+      "votes": 8,
+      "tags": [
+        "财务",
+        "运营",
+        "可信"
+      ],
+      "updatedAt": "2026-07-23T04:34:15.633Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "upload",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "c2548b95-456c-473a-8e6a-ce6ea57a923b",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w15",
+      "title": "投刊罗盘",
+      "summary": "输入题目或摘要，把研究主题、方法和投稿偏好转化为透明的期刊候选清单；同时比较适配度、JIF、JCR 分区、中科院 2025 分区、开放获取费用与投稿风险。",
+      "url": "https://journal-fit-navigator.vercel.app/",
+      "votes": 7,
+      "tags": [
+        "科研"
+      ],
+      "updatedAt": "2026-07-24T06:45:45.369Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": false,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "384cca0f-1a7b-45ab-944e-a5266f438176",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w16",
+      "title": "掌柜参谋",
+      "summary": "掌柜参谋 ShopMind 是一款基于 InfiniSynapse 的泛数据分析 Web 应用。用户加载订单、库存等经营数据后，系统自动生成经营日报与异常哨兵；每条洞察附带数据证据链，并给出今日可执行行动。自然语言追问由服务端调用 InfiniSynapse Server API（SSE 事件流 + newTask + 任务文件上传）完成深度分析，让不会 SQL 的老板也能完成「查数—归因—决策」全流程。",
+      "url": "http://82.156.104.3:8399/",
+      "votes": 5,
+      "tags": [
+        "可信"
+      ],
+      "updatedAt": "2026-07-26T08:18:32.050Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "upload",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "36846901-fb09-44a7-bbe4-5ff54a0b207b",
+        "repo_url": "https://github.com/CHENG-32/shopmind"
+      }
+    },
+    {
+      "id": "w17",
+      "title": "个人仅供参考",
+      "summary": "「本人仅供参考」是一款基于AI的多视角自我认知工具——你填一份16题的行为问卷，写三段最近的真实经历，再邀请几位朋友匿名打分，系统把这三个来源交给AI一起分析，找出你的自我认知和外部观察之间一致的地方与有趣的落差，生成一份每个结论都有据可查的三镜报告。它不做心理诊断，不贴标签，只是帮你看清\"我以为的自己\"和\"别人眼中的我\"之间，究竟差了多少。",
+      "url": "https://www.jxmx.shop/",
+      "votes": 5,
+      "tags": [],
+      "updatedAt": "2026-07-24T06:44:18.705Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": false,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "b9d3d477-01b8-445f-8145-f51f0343cb19",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w18",
+      "title": "提前退休研究所",
+      "summary": "提前退休研究所 是一个用真实数据回答\"这届年轻人到底几岁能退休\"的多源深度研判应用。 延迟退休落地、养老金精算报告刷屏、FIRE 成为年轻人的集体白日梦——但网上的讨论大多是情绪。本研究所做的事：把散落在国家统计局、人社部、全国人大决定、社科院、WHO、OECD、世界银行等机构的 12 个权威公开数据集建成研究所知识库（逐个经 InfiniSynapse 任务校验入库，全程后台日志可查），再由 InfiniSynapse 引擎做**知识库 + 联网检索**的多源交叉研判，产出六章一本正经、数字可溯源的深度叙事： 1. 你的退休年龄——内置退休年龄计算器：",
+      "url": "https://fire.lgbisha.cn",
+      "votes": 5,
+      "tags": [],
+      "updatedAt": "2026-07-22T05:20:42.108Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "web",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "75e93b7f-8e0c-46db-b5b1-f835c422a7ea",
+        "repo_url": "https://github.com/lgbisha/fire-institute"
+      }
+    },
+    {
+      "id": "w19",
+      "title": "ProjectValueLab",
+      "summary": "ProjectValueLab 是一个面向创业者、投资人、产品经理和创新团队的项目价值分析工具。用户输入项目名称、官网、文档或代码仓库后，系统会调用 InfiniSynapse API 驱动 AI Agent，对项目进行资料梳理、市场与竞品调研、用户需求分析、技术可行性判断、商业模式评估和风险识别，并生成结构化分析报告。 它适用于早期项目验证、产品方向评审、投资前初筛、内部立项讨论和商业计划完善等场景，帮助团队更系统地判断一个项目的真实价值、机会空间和后续优先级。",
+      "url": "https://pvl.octoooo.com/",
+      "votes": 5,
+      "tags": [],
+      "updatedAt": "2026-07-22T13:57:05.690Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "adbc678e-e52c-44d2-abc1-6226089e60fd",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w20",
+      "title": "语感工坊 YuGan",
+      "summary": "语感工坊（YuGan）是一款面向写作与表达训练人群的个人语感资产平台。用户在日常使用中沉淀「段落库 / 金句库 / 词语库」语料资产与学习行为日志，后端将全库数据注册为 InfiniSynapse 数据源，让 AI 不仅生成内容，更直接分析结构化的学习数据。 核心功能 1. 三大语料库：段落库（50–120 字沉浸式背诵）、金句库、词语库；词语从段落语境一键剥离，自动附原句例句； 2. 学习量化与双轨复习：遍数/时长全记录，艾宾浩斯曲线自动排期 + 自由复习双模式，徽章等级游戏化机制； 3. AI 语感全景大屏：三库资产环形图、五维语感能力雷达、近 7 ",
+      "url": "https://305758.xyz",
+      "votes": 4,
+      "tags": [],
+      "updatedAt": "2026-07-26T08:29:06.672Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "0dee60ec-048a-4baa-81e4-7ab5dd12cc9e",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w21",
+      "title": "住哪儿｜广佛租房通勤决策器",
+      "summary": "“住哪儿｜广佛租房通勤决策器”是一个面向广佛通勤人群、毕业生和预算敏感租客的租房决策辅助应用。用户可以载入内置广佛示例数据，或上传自己的 Excel/CSV 房源表，填写预算、最长通勤时间、户型、电梯、宠物、民用水电等条件，并自定义通勤、真实月成本、生活配套、居住环境四项权重。 应用会先用公开公式完成确定性筛选与评分，展示 TOP3 推荐、淘汰原因、租金与通勤图表、真实月成本和推荐稳定性。点击“生成 AI 报告”后，后端通过 InfiniSynapse Server API 发起分析任务，将清洗后的房源摘要、确定性排名、稳定性结果和用户偏好提交给 Inf",
+      "url": "https://zhunaer-guangfo-rent.u3618035537.chatgpt.site",
+      "votes": 3,
+      "tags": [
+        "生活"
+      ],
+      "updatedAt": "2026-07-25T16:00:55.290Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "upload",
+        "has_3d_or_rich_viz": true,
+        "exposes_task_id": true,
+        "is_official": false,
+        "gallery_id": "9bef1212-a489-4a32-986d-35ac0404f5fd",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w22",
+      "title": "数鉴交易市场",
+      "summary": "数据市场缺的不是货架，是成交前的信任。我们做的是「数据验货室」：买方只能提出经卖方批准的问题，InfiniSynapse 在卖方侧算，输出变成双方签署的质量证书。数据不出域，结论可核验——成交前，先成交「哪些问题可以被回答」。",
+      "url": "https://dataescrow.suzhouye.cn/",
+      "votes": 3,
+      "tags": [
+        "可信"
+      ],
+      "updatedAt": "2026-07-24T03:13:54.150Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": true,
+        "is_official": false,
+        "gallery_id": "17eaed41-7a78-4e96-b3e2-5ef5c53aa5b1",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w23",
+      "title": "屏时",
+      "summary": "抽你的屏幕人格 · 生成可分享的 FIFA 式球星卡 · 纯浏览器本地识别，不打扰、不上传",
+      "url": "https://screen.up.railway.app/",
+      "votes": 3,
+      "tags": [],
+      "updatedAt": "2026-07-24T02:11:09.070Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": false,
+        "data_source_type": "upload",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "7f410a88-5ca3-4cea-aea7-082448969402",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w24",
+      "title": "股票查询系统",
+      "summary": "面向庞大股民用户提供查询",
+      "url": "https://stock-insight-theta.vercel.app/",
+      "votes": 3,
+      "tags": [
+        "财务"
+      ],
+      "updatedAt": "2026-07-23T10:12:22.253Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": false,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "3fae27d5-d9ae-4688-8afb-d589429b940f",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w25",
+      "title": "司南 SINAN · 多智能体证据研判引擎",
+      "summary": "司南 SINAN 是一个基于 InfiniSynapse 的\"多智能体证据研判引擎\"。你问一个要做判断的问题（如\"房价还会跌多久\"\"这家公司值不值得入职\"\"这个稳赚项目是不是骗局\"），司南派出一支专家评审团联网多源取证，坚持\"无证据不立论\"——每条结论绑定证据与置信度，并抽取实体、发现隐藏关联（如反诈中揪出马甲账号话术一致的团伙特征），最终给出概率场景与可视化研判报告，支持一键分享、批注深化，报告页展示真实 taskId 可后台核验。适用于买房买金择时、入职尽调、投资避坑、识别骗局等高风险决策场景。",
+      "url": "http://47.119.112.225/sinan/app/",
+      "votes": 2,
+      "tags": [
+        "求职"
+      ],
+      "updatedAt": "2026-07-25T04:38:32.128Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "web",
+        "has_3d_or_rich_viz": true,
+        "exposes_task_id": true,
+        "is_official": false,
+        "gallery_id": "7413c68c-7f45-45e7-929f-1ec8ed16747d",
+        "repo_url": "https://github.com/bcefghj/sinan"
+      }
+    },
+    {
+      "id": "w26",
+      "title": "Evidence Desk 专家发现台",
+      "summary": "面向科研管理、技术尽调、人才寻访与跨学科合作团队的证据型专家发现工具。用户输入中英文研究问题，应用实时调用 OpenReview 公开 API，按标题、摘要、关键词、年份与作者位置聚合候选专家，展示可追溯论文证据，并提供 Google Scholar、OpenReview、AMiner、LinkedIn 定向核验入口。第二阶段通过服务端 InfiniSynapse API（SSE 事件流 + newTask）分析裁剪后的公开论文证据，比较候选匹配度，识别同名风险与证据缺口，生成可执行的人工核验清单和下一步调查建议。API Key 只保存于 Vercel ",
+      "url": "https://experts.threeradius.com",
+      "votes": 2,
+      "tags": [
+        "科研"
+      ],
+      "updatedAt": "2026-07-24T02:12:58.102Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "0e7f1f57-2125-409d-bd6e-6ce32a4322c9",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w27",
+      "title": "JobHunter Pro — 智能求职聚合平台",
+      "summary": "一、应用简洁 本产品是全网招聘聚合+AI智能求职工具。一键汇总全网岗位，可视化展示各地招聘热度、薪资和技能要求。依托AI能力实现岗位匹配、简历诊断、优化打磨，覆盖求职全流程，适配所有求职人群。 二、核心使用场景 1. 全网查岗、摸清行情：一键聚合全平台岗位，直观查看薪资、需求及热门城市，高效掌握行业招聘现状。 2. 智能匹配、精准投递：AI解析简历，智能比对岗位适配度，筛选优质岗位，减少无效海投。 3. AI改简历、提升竞争力：智能诊断简历问题，针对性优化结构与内容，贴合岗位招聘要求。 4. 新人求职、精准规划：助力应届生、转行人群摸清岗位门槛，找准能力",
+      "url": "https://6a61dad6aa683d65c326e57d--heartfelt-fairy-88ed7e.netlify.app/",
+      "votes": 2,
+      "tags": [
+        "求职"
+      ],
+      "updatedAt": "2026-07-23T10:11:44.034Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": false,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": true,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "5b33aa36-9989-4b43-87f7-2c16b0040127",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w28",
+      "title": "OPC Gate｜一人公司政策与落地路线诊断",
+      "summary": "OPC Gate 面向一人公司创业者，将分散的政策、园区/社区与算力资源转化为可解释、可追溯的落地决策。用户填写城市、团队规模、行业和项目阶段后，规则引擎先给出政策匹配、命中原因、风险边界及官方来源；服务端通过 InfiniSynapse Server API 先建立 SSE，再创建 newTask，实时生成推荐城市、机会证据、风险提示和七天行动计划。API Key 仅保存在 Cloudflare Pages Secret，返回真实 Task ID 供平台后台核验。真实调用 Task ID：850b9073-e8d9-49cb-9d03-9434f1f7",
+      "url": "https://opcgate.com",
+      "votes": 2,
+      "tags": [],
+      "updatedAt": "2026-07-23T05:48:48.962Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "web",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": true,
+        "is_official": false,
+        "gallery_id": "7b89bb25-dd97-48f5-b9a7-54df7299299b",
+        "repo_url": "https://github.com/siuserxiaowei/opc-policy"
+      }
+    },
+    {
+      "id": "w29",
+      "title": "装明白｜装修报价与合同风险联审 AI",
+      "summary": "装明白是一款面向装修业主的报价与合同风险联审 AI。用户上传多家公司报价单、装修合同和沟通承诺后，系统通过 InfiniSynapse Server API 发起多文件分析，统一项目名称、单位与施工范围，识别漏项、潜在增项、异常单价和合同风险，并生成签约价、常规预计价、风险上限三情景成本、原文证据链及可执行谈价清单。Web 端提供脱敏示例报告；评委也可在提交前填写自己的 InfiniSynapse API Key 体验真实分析，Key 仅用于本次任务，以 24 小时 HttpOnly 临时凭证保存，不进入 URL、前端存储、数据库或日志。",
+      "url": "https://zhuangmingbai.hudejing.art",
+      "votes": 2,
+      "tags": [
+        "生活",
+        "可信"
+      ],
+      "updatedAt": "2026-07-22T02:47:50.856Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "upload",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "bda51d02-b803-42db-867c-9fe8ba92b1f1",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w30",
+      "title": "travel-budget-planner",
+      "summary": "规划你的出行一切",
+      "url": "https://travel-budget-planner-clone.vercel.app/",
+      "votes": 2,
+      "tags": [],
+      "updatedAt": "2026-07-21T01:58:51.313Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": false,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "17b0aac3-0ae2-41c2-8370-89cf002d9fb7",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w31",
+      "title": "wisp science",
+      "summary": "一个致力于科研发现的工作台，将会调用InfiniSynapse API 用于科研相关文献的检索",
+      "url": "https://github.com/xuzhougeng/wisp-science/releases/",
+      "votes": 2,
+      "tags": [
+        "科研"
+      ],
+      "updatedAt": "2026-07-21T01:58:51.244Z",
+      "extras": {
+        "has_public_demo": false,
+        "mentions_infinisynapse": true,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "46f2ec8c-3f93-4d34-9c68-629f29eb3b2e",
+        "repo_url": "https://github.com/xuzhougeng/wisp-science/"
+      }
+    },
+    {
+      "id": "w32",
+      "title": "财格-AI犀利点评你的理财性格",
+      "summary": "一、应用解决的问题 -------------------------------------------------------------------------------- 年轻人普遍存在\"花钱无感\"的现象——月薪到账不知不觉就花完了，但很少有人 愿意认真审视自己的消费习惯。传统的理财测评工具过于严肃、门槛高、说教味 重，年轻人不愿用；社交媒体上的消费内容又以晒单和种草为主，缺少真正有 价值的反馈。 「财格」要解决的问题： · 用 10 秒的轻量输入，给用户一面\"消费镜子\"——看清自己的消费画像 · 用 AI 生成犀利幽默的点评代替枯燥说教，让反",
+      "url": "https://service.bckf.cn/caige/",
+      "votes": 2,
+      "tags": [
+        "求职",
+        "财务"
+      ],
+      "updatedAt": "2026-07-21T01:58:51.171Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "c6f5476a-dc8a-488c-94c9-9a83dac6876f",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w33",
+      "title": "明朝那些事儿",
+      "summary": "1.应用简介： 这个项目的意义，让我们厘清明朝那些事，包含时间线、历代皇帝、人物志、大事记、文化。让我们从洪武开国到崇祯殉国，从郑和远航到海禁锁国，走进中国历史上最波澜壮阔的朝代之一。对各代帝王的在位时间、年号等做出一一列举。对重大历史人物进行归类和贡献进行详细介绍。 2使用场景： 适用于喜欢明朝历史的爱好者、学生，及历史爱好者",
+      "url": "https://xiangyin2-dptggxonmj01.edgeone.cool?eo_token=7236a475d9d3922da38a6481ee23e153&eo_time=1783991242",
+      "votes": 2,
+      "tags": [],
+      "updatedAt": "2026-07-21T01:58:51.097Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": false,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "768f0141-45a4-448d-b059-6aecc4e2f9b9",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w34",
+      "title": "析数 · 智能数据分析平台（英文名：Analyx · Intelligent Data Analytics）",
+      "summary": "上传数据或一句话填写表单，AI 自动生成专业分析报告——支持联网检索公开信息、在线分享与 PDF 导出，中英文双语。 面向个人、职场、生活与轻经营的「泛数据分析 / 决策分析」平台，覆盖 **13 大场景**： 生活服务（零上传，支持联网） - 旅游费用估算：高铁/火车、高速、打车、门票、酒店分项预算 - 餐厅推荐助手：省市区 + 口味/价位/时段 → 联网餐厅短名单 - 应季蔬食参谋：按月份与口味推荐时令菜、做法、营养与一日三餐 - 运动锻炼规划：身高体重、伤病规避、工作时间适配的一周锻炼计划 表单决策（零上传，支持联网） - 跳槽 Offer 对比：",
+      "url": "https://www.lgbisha.cn",
+      "votes": 2,
+      "tags": [
+        "求职",
+        "财务",
+        "医疗",
+        "生活"
+      ],
+      "updatedAt": "2026-07-21T01:58:50.833Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "upload",
+        "has_3d_or_rich_viz": true,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "a1fc9405-8287-4198-95cc-0d7e4e1b9a12",
+        "repo_url": "https://github.com/lgbisha/analyx"
+      }
+    },
+    {
+      "id": "w35",
+      "title": "RepoPulse｜开源项目运营体检",
+      "summary": "RepoPulse 面向开源作者、独立开发者和小型研发团队。用户粘贴公开 GitHub 仓库地址，应用自动采集近 90 天提交、Issue、PR、Release 与贡献者数据，生成五维健康评分、风险证据和 7/30/90 天行动建议。后端先建立 InfiniSynapse Server API SSE 连接，再使用同一 connId/taskId 投递结构化仓库快照，由 InfiniSynapse 完成深度归因；API Key 仅存于服务端环境变量。",
+      "url": "https://repopulse-2026.regeditthao.chatgpt.site",
+      "votes": 2,
+      "tags": [],
+      "updatedAt": "2026-07-21T01:58:50.714Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "web",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": true,
+        "is_official": false,
+        "gallery_id": "a6a27a23-4f7d-40a0-b8af-059c1200f6e6",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w36",
+      "title": "择途 Zhitu",
+      "summary": "择途 Zhitu 不是简单的面试题库，而是一套从职业定位到面试提升的 AI 实战系统。基于InfiniSynapse API，结合用户经历、目标岗位与自定义资料，动态生成高度匹配的面试问题，并通过语音模拟、实时追问、多维评估和证据化复盘，还原真实面试压力与对话节奏。每次训练都会定位表达逻辑、岗位匹配度、案例可信度与能力短板，并自动转化为可执行的改进任务，形成“诊断—训练—反馈—再训练”的成长闭环。适用于校招、社招、转岗及高校就业辅导，既提升个人面试成功率，也能帮助机构规模化提供高质量、个性化的求职训练服务。 注意：因应用提供面试功能，可在登录后的应用上方",
+      "url": "http://115.29.201.209",
+      "votes": 1,
+      "tags": [
+        "求职"
+      ],
+      "updatedAt": "2026-07-26T13:04:17.133Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "d0e96889-208c-4bef-a023-2d533cfb03fc",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w37",
+      "title": "SEO Health Checker",
+      "summary": "SEO Health Checker 是一款\"即开即用\"的 AI SEO 健康检测工具，提供在线网页检测与浏览器插件双形态。用户粘贴任意页面 URL（或在浏览页面时点开安装好的插件），10-30 秒内即可获得标题、描述、规范链接、robots/sitemap、标题结构、图片 alt 等基础 SEO 体检报告。在此基础上，应用深度集成 InfiniSynapse 的 AI 数据分析能力与 Partner SSO 登录体系：用户一键登录后，可发起两类 AI 深度分析——E-E-A-T 内容质量评估（经验、专业、权威、可信等 8 个维度，参照 Google 质",
+      "url": "https://aimeetup.center/",
+      "votes": 1,
+      "tags": [
+        "运营"
+      ],
+      "updatedAt": "2026-07-26T11:56:37.115Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "a1234ef3-c8a7-4759-bdb4-f61151a19399",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w38",
+      "title": "上岸参谋",
+      "summary": "上岸参谋是一款面向考公/事业编考生的智能择岗分析工具。 解决的问题：面对数万条国考/省考职位，考生难以快速筛选出符合自身条件（学历、专业、政治面貌、基层经历等）的可报考职位，更难判断竞争强度并制定\"冲稳保\"报考策略。 目标用户：准备报考公务员或事业单位的在校生与社会考生。 核心功能： 1. 输入个人条件（学历/专业/政治面貌/户籍/意向地区等），AI 基于真实职位表数据进行硬性资格匹配 2. 按竞争度评估进行冲/稳/保三档分档推荐 3. 流式输出完整的个人报考策略报告（Markdown 格式，含职位对比表） 4. 支持多轮追问深化分析（如\"只看广东海关的",
+      "url": "http://47.122.117.93:3001",
+      "votes": 1,
+      "tags": [],
+      "updatedAt": "2026-07-26T08:19:53.448Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "builtin",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "ad16b198-692a-4d29-ab52-9730fde4ccb7",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w39",
+      "title": "sageteach高中复盘工具",
+      "summary": "Sage 是面向高中生的学科复盘 App：拍一道错题或聊一下卡点，AI 帮你拆思路、标知识点，再连到辅学（讲解 + 同类练手）和今晚任务，把「这题不会」收成「这个考点还能接着练」。 典型场景 晚自习 / 回家复盘：拍错题，看方法框架，记进薄弱点 考前巩固：在辅学里按考点看推荐讲解、做练手 情绪上头时：当学长聊天，先稳住再拆题 微信里随手打开：手机网页用，不用装 App 一句话：拍错题 → 识考点 → 辅学跟进 → 今天少走一点弯路。",
+      "url": "https://sageteach.top",
+      "votes": 1,
+      "tags": [],
+      "updatedAt": "2026-07-25T16:02:12.202Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": false,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "2dc67800-33b6-49fc-9e61-f0bb04d1fa38",
+        "repo_url": "https://github.com/zhengyongming06-code/sageteach.git"
+      }
+    },
+    {
+      "id": "w40",
+      "title": "外贸实时获客系统",
+      "summary": "帮我外贸群体精准实时获取客源，数据源：b2b：阿里国际站、中国制造网、Global Sources、TradeIndia、EC21，自媒体：LinkedIn、Twitter/X、Facebook Groups，进出口记录：USITC、Eurostat、TradeMap、Panjiva",
+      "url": "http://120.55.80.245:3000/dashboard",
+      "votes": 1,
+      "tags": [],
+      "updatedAt": "2026-07-25T04:37:04.632Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": false,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "592357fb-e516-4ca7-bd66-ce2f51487958",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w41",
+      "title": "FinPDF Extract",
+      "summary": "上传金融类PDF文件，提取文件里的Excel表格，支持在线预览、编辑、双屏核对和导出等功能",
+      "url": "https://kaiww.cn/home",
+      "votes": 1,
+      "tags": [],
+      "updatedAt": "2026-07-21T01:58:51.137Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": false,
+        "data_source_type": "upload",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "38381878-e883-4d16-81de-875193cce835",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w42",
+      "title": "智能旅游",
+      "summary": "当用户注册后在输入框填写想去的地方 智能体自动生成方案 用户相互之间也可以添加好友 也可以在广场发布自己的见闻",
+      "url": "http://115.190.225.153:25000",
+      "votes": 1,
+      "tags": [
+        "生活"
+      ],
+      "updatedAt": "2026-07-21T01:58:50.950Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": false,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "8c02e35b-e465-43d0-9de4-70a60b736413",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w43",
+      "title": "DataForNGO Lab — Insight Engine",
+      "summary": "【解决的问题】NGO（公益组织）项目官员往往缺乏数据科学能力，难以诊断受助项目「为何」表现不佳，也缺乏一套合规、可审计的决策工具来判断「该怎么做」。 【目标用户】NGO / 公益组织项目官员、东南亚（SEA）社会项目运营者，以及任何需要以合规方式做泛数据分析的非技术团队。 【核心功能】 1. 嵌套推理图洞察卡：将自然语言问题转化为「诊断（实际 vs 预期）→ 模拟杠杆 → 人工把关建议」的结构化洞察。 2. PDPA 合规 GOVERN 闸门：发布前强制校验 k-匿名（分群人数 ≥ k）、同意义务目的限制、PII 个人身份信息脱敏，并导出可审计追溯、PD",
+      "url": "https://dataforngo-lab.swmengappdev.workers.dev",
+      "votes": 1,
+      "tags": [],
+      "updatedAt": "2026-07-21T01:58:50.875Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "c4c595a4-c31d-4c37-9ec9-93d771897792",
+        "repo_url": "https://github.com/Whyme-Labs/dataforngo-lab"
+      }
+    },
+    {
+      "id": "w44",
+      "title": "AI旅游助手",
+      "summary": "还在熬夜翻几十篇游记做旅游攻略？还在到当地才踩天价餐厅、冷门景点大坑？这款 AI 旅游助手彻底颠覆传统出行规划！",
+      "url": "http://115.190.237.248/",
+      "votes": 1,
+      "tags": [
+        "生活"
+      ],
+      "updatedAt": "2026-07-21T01:58:50.800Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": false,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "7eae0b7a-296f-4452-a62e-4840542cf199",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w45",
+      "title": "明日足球",
+      "summary": "明日足球是一款面向全球球迷、足球内容创作者和业余教练的世界杯战术分析工具。用户可选择比赛，查看比分、阵容、关键事件和战术回放，并一键生成 AI 战术复盘。 应用会从现有足球数据接口获取比赛、首发阵容和战术片段，整理为结构化数据后，通过 InfiniSynapse Server API 生成分析报告，包括比赛走势、双方战术差异、关键转折点、关键球员及最终战术总结，帮助普通用户更直观地理解比赛，而不只是查看比分和基础统计。",
+      "url": "https://www.yomujp.top/",
+      "votes": 0,
+      "tags": [],
+      "updatedAt": "2026-07-26T11:59:39.062Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": false,
+        "gallery_id": "28982fb5-b512-45f9-b1b8-66d731049a61",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w46",
+      "title": "报告快写",
+      "summary": "InfiniSynapse 官方报告工作台：支持资料上传、知识库、结构化长报告、可审计引用、批注修订，以及 PDF / Word 导出。",
+      "url": "https://www.infinisynapse.cn/apps/report-writer",
+      "votes": 0,
+      "tags": [
+        "官方样板"
+      ],
+      "updatedAt": "2026-07-20T09:47:49.683Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "upload",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": true,
+        "gallery_id": "2d0749ea-a350-4a5b-b1ed-2adff12a8434",
+        "repo_url": ""
+      }
+    },
+    {
+      "id": "w47",
+      "title": "帮我找到那个东西",
+      "summary": "InfiniSynapse 官方商品侦探：即使不知道商品名，也能按用途描述需求，并借助用户自己的 Chrome 核对商品、加入购物车，停在付款前。",
+      "url": "https://www.infinisynapse.cn/apps/find-that-thing",
+      "votes": 0,
+      "tags": [
+        "官方样板"
+      ],
+      "updatedAt": "2026-07-20T09:48:13.631Z",
+      "extras": {
+        "has_public_demo": true,
+        "mentions_infinisynapse": true,
+        "data_source_type": "mixed",
+        "has_3d_or_rich_viz": false,
+        "exposes_task_id": false,
+        "is_official": true,
+        "gallery_id": "8eef6f4b-774c-4ca8-8355-9fc057fa9027",
+        "repo_url": ""
+      }
+    }
+  ],
+  "workCount": 47
+}

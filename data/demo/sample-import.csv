@@ -1,0 +1,3 @@
+title,summary,url,votes,tags,category_guess,has_public_demo,mentions_infinisynapse,data_source_type
+示例作品A,这是一个演示导入的作品简介,https://example.com,3,"运营,复盘",垂直运营,true,true,upload
+示例作品B,另一件偏红海的求职助手示例,,12,"求职,简历",求职诊断,false,true,web

@@ -1,0 +1,23 @@
+# 依赖与构建产物
+node_modules/
+dist/
+*.tsbuildinfo
+.vite/
+
+# 环境变量与密钥（保留 .env.example）
+.env
+.env.*
+!.env.example
+
+# 运行时持久化 / 日志 / 系统文件
+data/runtime/
+*.log
+.DS_Store
+Thumbs.db
+
+# 个人任务备忘（不入库）
+agent.md
+
+# Cursor 本地 QA 截图等中间产物（保留项目 skill）
+.cursor/*.png
+.cursor/qa-*
